@@ -2,10 +2,9 @@
 #!desc=每日领取铜币 · Cookie 自动抓取
 #!author=凉心
 #!homepage=https://github.com/52Lxcloud/ScriptKit
-#!openUrl=http://boxjs.com/#/app/V2EXCheckin
 #!icon=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/v2ex.png
 #!category=凉心Tools
-#!date=2026-12-21 12:35:29
+#!date=2026-12-21 14:03:52
 #!arguments=CronExp:10 0 * * *,User:,LogLevel:info
 #!arguments-desc=CronExp:签到时间 (Cron 表达式)\nUser:用户名\n留空则任意个人主页触发 Cookie 抓取；填写后仅匹配该用户\nLogLevel:off/error/warn/info/debug/all (排查问题时填 debug)
 

@@ -2,14 +2,14 @@
 
 ## Shadowrocket 模块
 
-复制模块链接并在 Shadowrocket → 配置 → 模块 中导入
+点击安装一键导入
 
-| 名称 | 说明 | 模块 |
+| 名称 | 说明 | 安装 |
 |:--:|:--:|:--:|
-| Flarum | 签到 · 多站点 | [flarum.sgmodule](https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Shadowrocket/flarum.sgmodule) |
-| AkileCloud | 签到 · 账号登录 | [akile.sgmodule](https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Shadowrocket/akile.sgmodule) |
-| V2EX | 签到 · Cookie 抓取 | [v2ex.sgmodule](https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Shadowrocket/v2ex.sgmodule) |
-| NodeSeek | 签到 · Headers 抓取 | [nodeseek.sgmodule](https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Shadowrocket/nodeseek.sgmodule) |
-| Ninebot | 签到 · Token 抓取 | [ninebot.sgmodule](https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Shadowrocket/ninebot.sgmodule) |
+| Flarum | 签到 · 多站点 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://link.lxya.de/shadowrocket/install?module=https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FShadowrocket%2Fflarum.sgmodule) |
+| AkileCloud | 签到 · 账号登录 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://link.lxya.de/shadowrocket/install?module=https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FShadowrocket%2Fakile.sgmodule) |
+| V2EX | 签到 · Cookie 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://link.lxya.de/shadowrocket/install?module=https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FShadowrocket%2Fv2ex.sgmodule) |
+| NodeSeek | 签到 · Headers 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://link.lxya.de/shadowrocket/install?module=https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FShadowrocket%2Fnodeseek.sgmodule) |
+| Ninebot | 签到 · Token 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://link.lxya.de/shadowrocket/install?module=https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FShadowrocket%2Fninebot.sgmodule) |
 
 </div>

@@ -4,15 +4,15 @@
 
 ### 定时任务合集
 
-[![订阅任务](https://img.shields.io/badge/一键订阅-blue?style=flat-square)](https://quantumult.app/x/open-app/ui?module=gallery&type=task&action=add&content=%5B%22https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FQuantumultX%2FQX-Task.json%22%5D)
+[![订阅任务](https://img.shields.io/badge/一键订阅-blue?style=flat-square)](https://link.lxya.de/quanx/ui?module=gallery&type=task&action=add&content=%5B%22https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FQuantumultX%2FQX-Task.json%22%5D)
 
 ### 抓包重写
 
 | 名称 | 说明 | 安装 |
 |:--:|:--:|:--:|
-| V2EX | 签到 · Cookie 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FQuantumultX%2Fv2ex.snippet%2C%20tag%3DV2EX%20%E7%AD%BE%E5%88%B0%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) |
-| NodeSeek | 签到 · Headers 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FQuantumultX%2Fnodeseek.snippet%2C%20tag%3DNodeSeek%20%E7%AD%BE%E5%88%B0%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) |
-| Ninebot | 签到 · Token 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://quantumult.app/x/open-app/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FQuantumultX%2Fninebot.snippet%2C%20tag%3D%E4%B9%9D%E5%8F%B7%E5%87%BA%E8%A1%8C%20%E7%AD%BE%E5%88%B0%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) |
+| V2EX | 签到 · Cookie 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://link.lxya.de/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FQuantumultX%2Fv2ex.snippet%2C%20tag%3DV2EX%20%E7%AD%BE%E5%88%B0%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) |
+| NodeSeek | 签到 · Headers 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://link.lxya.de/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FQuantumultX%2Fnodeseek.snippet%2C%20tag%3DNodeSeek%20%E7%AD%BE%E5%88%B0%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) |
+| Ninebot | 签到 · Token 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://link.lxya.de/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FQuantumultX%2Fninebot.snippet%2C%20tag%3D%E4%B9%9D%E5%8F%B7%E5%87%BA%E8%A1%8C%20%E7%AD%BE%E5%88%B0%2C%20opt-parser%3Dfalse%2C%20enabled%3Dtrue%22%5D%7D) |
 
 </div>
 

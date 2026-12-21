@@ -2,10 +2,9 @@
 #!desc=每日签到 · 账号登录
 #!author=凉心
 #!homepage=https://github.com/52Lxcloud/ScriptKit
-#!openUrl=http://boxjs.com/#/app/AkileCheckin
 #!icon=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/akile.png
 #!tag=凉心Tools
-#!date=2026-12-21 12:35:29
+#!date=2026-12-21 14:03:52
 
 [Argument]
 CronExp = input,"30 7 * * *",tag=签到时间,desc=签到时间 (Cron 表达式)
