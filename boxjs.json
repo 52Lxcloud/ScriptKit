@@ -136,8 +136,8 @@
 					"name": "账号列表",
 					"val": "",
 					"type": "textarea",
-					"placeholder": "deviceId:eyJhbGci...",
-					"desc": "格式: deviceId:Authorization，多个用 ; 分隔。打开 App 签到页可自动抓取"
+					"placeholder": "uid:eyJhbGci...",
+					"desc": "格式: uid:Authorization，多个用 ; 分隔。打开 App 签到页可自动抓取"
 				}
 			],
 			"author": "@凉心",
