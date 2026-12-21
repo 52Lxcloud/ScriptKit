@@ -1,0 +1,11 @@
+{
+	"name": "凉心Tools 签到任务",
+	"description": "凉心Tools 自动签到脚本合集",
+	"task": [
+		"10 8 * * * https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/flarum.js, tag=Flarum 签到, img-url=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/flarum.png, enabled=true",
+		"30 7 * * * https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/akile.js, tag=AkileCloud 签到, img-url=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/akile.png, enabled=true",
+		"10 0 * * * https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/v2ex.js, tag=V2EX 签到, img-url=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/v2ex.png, enabled=true",
+		"7 0 * * * https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/nodeseek.js, tag=NodeSeek 签到, img-url=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/nodeseek.png, enabled=true",
+		"10 8 * * * https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/ninebot.js, tag=九号出行 签到, img-url=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/ninebot.png, enabled=true"
+	]
+}

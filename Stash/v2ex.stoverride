@@ -1,0 +1,31 @@
+name: 'V2EX 签到'
+desc: '每日领取铜币 · Cookie 自动抓取'
+author: '凉心'
+category: '凉心Tools'
+homepage: 'https://github.com/52Lxcloud/ScriptKit'
+openUrl: 'http://boxjs.com/#/app/V2EXCheckin'
+icon: 'https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/v2ex.png'
+date: '2026-12-21 12:35:29'
+version: '1.0.1'
+
+http:
+  mitm:
+    - www.v2ex.com
+  script:
+    - match: '^https?:\/\/www\.v2ex\.com\/member\/[^\/?#]+'
+      name: V2EX
+      type: request
+      require-body: false
+      argument: 'LogLevel=info'
+
+cron:
+  script:
+    - name: V2EX
+      cron: '10 0 * * *'
+      argument: 'LogLevel=info'
+      timeout: 60
+
+script-providers:
+  V2EX:
+    url: https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/v2ex.js
+    interval: 86400

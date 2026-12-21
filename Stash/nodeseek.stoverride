@@ -1,0 +1,31 @@
+name: 'NodeSeek 签到'
+desc: '自动签到领鸡腿 · Headers 抓取'
+author: '凉心'
+category: '凉心Tools'
+homepage: 'https://github.com/52Lxcloud/ScriptKit'
+openUrl: 'http://boxjs.com/#/app/NodeseekCheckin'
+icon: 'https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/nodeseek.png'
+date: '2026-12-21 12:35:29'
+version: '1.0.1'
+
+http:
+  mitm:
+    - www.nodeseek.com
+  script:
+    - match: '^https:\/\/www\.nodeseek\.com\/api\/account\/getInfo\/[0-9]+\?readme=1$'
+      name: Nodeseek
+      type: request
+      require-body: false
+      argument: 'LogLevel=info'
+
+cron:
+  script:
+    - name: Nodeseek
+      cron: '7 0 * * *'
+      argument: 'LogLevel=info'
+      timeout: 60
+
+script-providers:
+  Nodeseek:
+    url: https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/nodeseek.js
+    interval: 86400

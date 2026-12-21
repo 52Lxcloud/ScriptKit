@@ -13,14 +13,18 @@
 
 ---
 
-> 欢迎订阅 [凉心の小窝](https://t.me/Lx_hub)，获取最新信息
+> 欢迎订阅 [LxinDev](https://t.me/LxinDev)，获取最新信息
 
 ### 目录
 
 ```
 ScriptKit
 ├── Scripts/            # 跨平台 JS 脚本
-├── Surge/              # Surge 模块
+├── Surge/              # Surge 模块 (.sgmodule)
+├── Loon/               # Loon 插件 (.plugin)
+├── Stash/              # Stash 覆写 (.stoverride)
+├── QuantumultX/        # Quantumult X 重写 (.snippet) & QX-Task.json
+├── Shadowrocket/       # Shadowrocket 模块 (.sgmodule)
 ├── Scripting/          # Scripting 模块
 └── boxjs.json
 ```
@@ -31,6 +35,12 @@ ScriptKit
 
 ```
 https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/boxjs.json
+```
+
+### Quantumult X 计划任务订阅
+
+```
+https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/QuantumultX/QX-Task.json
 ```
 
 ### 免责声明

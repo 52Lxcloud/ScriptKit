@@ -8,7 +8,10 @@
 		{
 			"id": "FlarumCheckin",
 			"name": "Flarum 签到",
-			"keys": ["Flarum.Sites", "Flarum.Accounts"],
+			"keys": [
+				"Flarum.Sites",
+				"Flarum.Accounts"
+			],
 			"settings": [
 				{
 					"id": "Flarum.Sites",
@@ -37,7 +40,9 @@
 		{
 			"id": "AkileCheckin",
 			"name": "AkileCloud 签到",
-			"keys": ["Akile.Accounts"],
+			"keys": [
+				"Akile.Accounts"
+			],
 			"settings": [
 				{
 					"id": "Akile.Accounts",
@@ -58,7 +63,10 @@
 		{
 			"id": "V2EXCheckin",
 			"name": "V2EX 签到",
-			"keys": ["V2EX.User", "V2EX.Cookie"],
+			"keys": [
+				"V2EX.User",
+				"V2EX.Cookie"
+			],
 			"settings": [
 				{
 					"id": "V2EX.User",
@@ -85,30 +93,12 @@
 			]
 		},
 		{
-			"id": "NinebotCheckin",
-			"name": "九号出行 签到",
-			"keys": ["Ninebot.Accounts"],
-			"settings": [
-				{
-					"id": "Ninebot.Accounts",
-					"name": "账号列表",
-					"val": "",
-					"type": "textarea",
-					"placeholder": "deviceId:eyJhbGci...",
-					"desc": "格式: deviceId:Authorization，多个用 ; 分隔。打开 App 签到页可自动抓取"
-				}
-			],
-			"author": "@凉心",
-			"repo": "https://github.com/52Lxcloud/ScriptKit",
-			"icons": [
-				"https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/ninebot.png",
-				"https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/ninebot.png"
-			]
-		},
-		{
 			"id": "NodeseekCheckin",
 			"name": "NodeSeek 签到",
-			"keys": ["Nodeseek.User", "Nodeseek.Headers"],
+			"keys": [
+				"Nodeseek.User",
+				"Nodeseek.Headers"
+			],
 			"settings": [
 				{
 					"id": "Nodeseek.User",
@@ -132,6 +122,29 @@
 			"icons": [
 				"https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/nodeseek.png",
 				"https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/nodeseek.png"
+			]
+		},
+		{
+			"id": "NinebotCheckin",
+			"name": "九号出行 签到",
+			"keys": [
+				"Ninebot.Accounts"
+			],
+			"settings": [
+				{
+					"id": "Ninebot.Accounts",
+					"name": "账号列表",
+					"val": "",
+					"type": "textarea",
+					"placeholder": "deviceId:eyJhbGci...",
+					"desc": "格式: deviceId:Authorization，多个用 ; 分隔。打开 App 签到页可自动抓取"
+				}
+			],
+			"author": "@凉心",
+			"repo": "https://github.com/52Lxcloud/ScriptKit",
+			"icons": [
+				"https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/ninebot.png",
+				"https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/ninebot.png"
 			]
 		}
 	]

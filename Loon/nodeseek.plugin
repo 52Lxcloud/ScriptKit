@@ -1,0 +1,20 @@
+#!name=NodeSeek 签到
+#!desc=自动签到领鸡腿 · Headers 抓取
+#!author=凉心
+#!homepage=https://github.com/52Lxcloud/ScriptKit
+#!openUrl=http://boxjs.com/#/app/NodeseekCheckin
+#!icon=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/nodeseek.png
+#!tag=凉心Tools
+#!date=2026-12-21 12:35:29
+
+[Argument]
+CronExp = input,"7 0 * * *",tag=签到时间,desc=签到时间 (Cron 表达式)
+USER_ID = input,"",tag=用户UID,desc=用户UID · 留空则任意个人主页触发 Headers 抓取；填写 /space/ 后的数字则仅匹配该 UID
+LogLevel = select,"info","off","error","warn","debug","all",tag=日志级别,desc=off/error/warn/info/debug/all (排查问题时填 debug)
+
+[Script]
+http-request ^https:\/\/www\.nodeseek\.com\/api\/account\/getInfo\/[0-9]+\?readme=1$ script-path=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/nodeseek.js, tag=Nodeseek_Header, argument=[{USER_ID},{LogLevel}], requires-body=false, enable=true
+cron {CronExp} script-path=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/nodeseek.js, tag=Nodeseek_Checkin, argument=[{USER_ID},{LogLevel}], timeout=60, enable=true
+
+[MitM]
+hostname = www.nodeseek.com
