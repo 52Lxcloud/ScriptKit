@@ -11,5 +11,6 @@
 | V2EX | 签到 · Cookie 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://link.lxya.de/shadowrocket/install?module=https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FShadowrocket%2Fv2ex.sgmodule) |
 | NodeSeek | 签到 · Headers 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://link.lxya.de/shadowrocket/install?module=https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FShadowrocket%2Fnodeseek.sgmodule) |
 | Ninebot | 签到 · Token 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://link.lxya.de/shadowrocket/install?module=https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FShadowrocket%2Fninebot.sgmodule) |
+| Zeeho | 签到 · Token 抓取 | [![Install](https://img.shields.io/badge/安装-blue?style=flat-square)](https://link.lxya.de/shadowrocket/install?module=https%3A%2F%2Fraw.githubusercontent.com%2F52Lxcloud%2FScriptKit%2Fmain%2FShadowrocket%2Fzeeho.sgmodule) |
 
 </div>

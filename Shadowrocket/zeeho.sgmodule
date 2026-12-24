@@ -1,0 +1,16 @@
+#!name=极核 签到
+#!desc=自动签到领积分 · Token 抓取
+#!author=凉心
+#!homepage=https://github.com/52Lxcloud/ScriptKit
+#!icon=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/zeeho.png
+#!category=凉心Tools
+#!date=2026-12-24 17:41:54
+#!arguments=CronExp:15 8 * * *,LogLevel:info
+#!arguments-desc=CronExp:签到时间 (Cron 表达式)\nLogLevel:off/error/warn/info/debug/all (排查问题时填 debug)
+
+[Script]
+Zeeho_Header=type=http-request,pattern=^https:\/\/h5\.zeehoev\.com\/cfmotoservermine\/H5\/signin\/info,requires-body=0,max-size=0,script-path=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/zeeho.js,argument="LogLevel={{{LogLevel}}}"
+Zeeho_Checkin=type=cron,cronexp="{{{CronExp}}}",wake-system=1,timeout=60,script-path=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/zeeho.js,argument="LogLevel={{{LogLevel}}}"
+
+[MITM]
+hostname = %APPEND% h5.zeehoev.com

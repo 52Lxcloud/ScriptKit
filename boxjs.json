@@ -146,6 +146,29 @@
 				"https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/ninebot.png",
 				"https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/ninebot.png"
 			]
+		},
+		{
+			"id": "ZeehoCheckin",
+			"name": "极核 签到",
+			"keys": [
+				"Zeeho.Accounts"
+			],
+			"settings": [
+				{
+					"id": "Zeeho.Accounts",
+					"name": "账号列表",
+					"val": "",
+					"type": "textarea",
+					"placeholder": "user_id:token",
+					"desc": "格式: user_id:token，多个用 ; 分隔。打开极核 App 签到页可自动抓取"
+				}
+			],
+			"author": "@凉心",
+			"repo": "https://github.com/52Lxcloud/ScriptKit",
+			"icons": [
+				"https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/zeeho.png",
+				"https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/zeeho.png"
+			]
 		}
 	]
 }

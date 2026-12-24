@@ -1,0 +1,15 @@
+#!name = 极核 签到
+#!desc = 自动签到领积分 · Token 抓取
+#!author = 凉心
+#!homepage = https://github.com/52Lxcloud/ScriptKit
+#!category = 凉心Tools
+#!date = 2026-12-24 17:41:54
+
+# 点击计划任务,文本方式添加这行
+# 15 8 * * * https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/zeeho.js, tag=极核 签到
+
+#[rewrite_local]
+^https:\/\/h5\.zeehoev\.com\/cfmotoservermine\/H5\/signin\/info url script-request-header https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/zeeho.js
+
+#[mitm]
+hostname = h5.zeehoev.com

@@ -1,0 +1,30 @@
+name: '极核 签到'
+desc: '自动签到领积分 · Token 抓取'
+author: '凉心'
+category: '凉心Tools'
+homepage: 'https://github.com/52Lxcloud/ScriptKit'
+icon: 'https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/zeeho.png'
+date: '2026-12-24 17:41:54'
+version: '1.0.0'
+
+http:
+  mitm:
+    - h5.zeehoev.com
+  script:
+    - match: '^https:\/\/h5\.zeehoev\.com\/cfmotoservermine\/H5\/signin\/info'
+      name: Zeeho
+      type: request
+      require-body: false
+      argument: 'LogLevel=info'
+
+cron:
+  script:
+    - name: Zeeho
+      cron: '15 8 * * *'
+      argument: 'LogLevel=info'
+      timeout: 60
+
+script-providers:
+  Zeeho:
+    url: https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/zeeho.js
+    interval: 86400

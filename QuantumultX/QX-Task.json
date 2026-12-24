@@ -19,6 +19,10 @@
 		{
 			"config": "10 8 * * * https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/ninebot.js, tag=九号出行 签到, img-url=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/ninebot.png, enabled=true",
 			"addons": "https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/QuantumultX/ninebot.snippet, tag=九号出行 签到"
+		},
+		{
+			"config": "15 8 * * * https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Scripts/zeeho.js, tag=极核 签到, img-url=https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Icons/zeeho.png, enabled=true",
+			"addons": "https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/QuantumultX/zeeho.snippet, tag=极核 签到"
 		}
 	]
 }

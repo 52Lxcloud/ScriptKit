@@ -11,5 +11,6 @@
 | [v2ex.js](v2ex.js) | V2EX 签到 |
 | [nodeseek.js](nodeseek.js) | NodeSeek 签到 |
 | [ninebot.js](ninebot.js) | 九号出行 签到 |
+| [zeeho.js](zeeho.js) | 极核 签到 |
 
 </div>
