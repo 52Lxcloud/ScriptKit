@@ -97,7 +97,8 @@
 			"name": "NodeSeek 签到",
 			"keys": [
 				"Nodeseek.User",
-				"Nodeseek.Headers"
+				"Nodeseek.Headers",
+				"Nodeseek.Notify"
 			],
 			"settings": [
 				{
@@ -115,6 +116,13 @@
 					"type": "textarea",
 					"placeholder": "自动抓取，一般无需手动填写",
 					"desc": "访问个人主页后自动获取，也可手动粘贴 JSON"
+				},
+				{
+					"id": "Nodeseek.Notify",
+					"name": "签到通知",
+					"val": true,
+					"type": "boolean",
+					"desc": "签到通知开关"
 				}
 			],
 			"author": "@凉心",
